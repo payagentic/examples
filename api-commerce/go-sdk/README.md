@@ -152,7 +152,7 @@ var balance payagentic.BalanceResponse
 client, _ := payagentic.NewClient(
     payagentic.WithAPIKey("pa_test_…"),
     payagentic.WithAgentID("agent_…"),
-    payagentic.WithBaseURL("https://api.staging.payagentic.ai"),
+    payagentic.WithBaseURL("https://app.staging.payagentic.ai"),
     payagentic.WithTimeout(30 * time.Second),
     payagentic.WithRetryPolicy(middleware.RetryPolicy{
         MaxRetries: 3,
